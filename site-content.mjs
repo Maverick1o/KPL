@@ -480,9 +480,9 @@ const pageContent = {
             <div class="booking-panel-body">
               <h2>Pick a time that works for you.</h2>
               <p>Times are shown in your timezone. After you book, you’ll get a confirmation email with the Google Meet link.</p>
-              <p class="booking-gift-switch">Booking for someone else? <a href="gift.html">Request a gift certificate instead.</a></p>
               <div class="booking-cal" id="booking-cal" data-cal-link="kirklandproductlab/intro-call"><p class="booking-cal-fallback">Loading the calendar… If it doesn’t appear, <a href="https://cal.com/kirklandproductlab/intro-call" target="_blank" rel="noopener noreferrer">open the booking calendar in a new tab</a>.</p></div>
               <p class="booking-form-question">Don’t see a time that works? <a href="contact.html">Send me a message</a> and we’ll find one. Or <a href="${instagramDmHref}" target="_blank" rel="noopener noreferrer">message Kevin on Instagram</a>.</p>
+              <p class="booking-gift-switch">Booking for someone else? <a href="gift.html">Request a gift certificate instead.</a></p>
             </div>
           </div>
         </div>
