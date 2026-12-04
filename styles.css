@@ -2449,8 +2449,10 @@ h1 span, h2 span,
 .gift-form-status { margin: 0; text-align: left; line-height: 1.5; }
 .gift-bottom-cta { padding-block: 72px; }
 .gift-bottom-cta .cta-card { align-items: center; }
-.offer-details .offer-gift-link { color: var(--rust); font-weight: 700; text-decoration: underline; text-decoration-color: rgba(232,48,24,.4); text-underline-offset: 3px; }
-.offer-details .offer-gift-link:hover, .detail-gift-link a:hover, .price-gift-link a:hover, .booking-gift-switch a:hover, .parent-gift-link a:hover { text-decoration-color: currentColor; }
+.offer-gift { margin: 10px 0 0; font-size: 12px; }
+.offer-gift .offer-gift-link { color: var(--muted); font-weight: 600; text-decoration: underline; text-decoration-color: rgba(232,48,24,.35); text-underline-offset: 3px; transition: color .15s ease; }
+.offer-gift .offer-gift-link:hover { color: var(--rust); }
+.offer-gift .offer-gift-link:hover, .detail-gift-link a:hover, .price-gift-link a:hover, .booking-gift-switch a:hover, .parent-gift-link a:hover { text-decoration-color: currentColor; }
 .detail-gift-link, .price-gift-link, .booking-gift-switch, .parent-gift-link { color: #58636a; }
 .detail-gift-link a, .price-gift-link a, .booking-gift-switch a, .parent-gift-link a { color: var(--rust); font-weight: 700; text-decoration: underline; text-decoration-color: rgba(232,48,24,.38); text-underline-offset: 3px; }
 .home-starter-actions > .text-link[href="gift.html"] { color: var(--rust); }
@@ -2498,3 +2500,29 @@ h1 span, h2 span,
 .booking-cal-fallback a { color: var(--ink); text-decoration: underline; text-underline-offset: 2px; }
 .booking-panel-body > .booking-form-question { max-width: none; margin-top: 18px; text-align: center; font-size: 12px; }
 .booking-panel-body > .booking-gift-switch { max-width: none; margin-top: 8px; text-align: center; font-size: 12px; }
+
+/* Home hero polish */
+.offer-details { overflow: hidden; column-gap: 19px; row-gap: 4px; }
+.offer-details > * { position: relative; }
+.offer-details > * + *::before { content: '·'; position: absolute; left: -12px; color: var(--muted); }
+.nowrap { white-space: nowrap; }
+.home-hero .title-word { margin-bottom: .17em; }
+.hero-details-link span { transition: transform .15s ease; }
+.hero-details-link:hover { text-decoration: underline; text-underline-offset: 4px; }
+.hero-details-link:hover span { transform: translateX(3px); }
+.coach-layout { min-height: 0; padding-block: 16px; }
+.coach-photo { width: 60px; height: 60px; flex-basis: 60px; }
+.proof-label { margin-bottom: 7px; }
+.proof-wrap { padding-left: 22px; border-left: 1px solid rgba(248,241,220,.24); }
+.home-hero .hero-grid { padding-top: 56px; }
+@media (max-width: 900px) {
+  .proof-wrap { padding-left: 0; border-left: 0; }
+  .home-hero .hero-grid { padding-top: 48px; }
+}
+@media (max-width: 520px) {
+  .offer-details { column-gap: 19px; }
+  .coach-layout { padding-block: 14px; }
+  .coach-photo { width: 52px; height: 52px; flex-basis: 52px; }
+  .proof-wrap { padding-top: 9px; border-top: 1px solid rgba(248,241,220,.2); }
+  .home-hero .hero-grid { padding-top: 40px; }
+}
